@@ -17,4 +17,22 @@ brew uninstall --zap --cask kiri   # the app, Kiri's setup, and its images and v
 
 The cask is on its way to Homebrew's main list too. Once it lands there, `brew install --cask kiri` will work without this tap.
 
+## Kiri Forge
+
+[Kiri Forge](https://runkiri.com/forge/) is Kiri's image builder. It builds your Dockerfiles from one binary, with no daemon.
+
+```sh
+brew install libracoder/kiri/forge
+```
+
+This installs the `kfg` command, and `kiri-forge`, which is the same program under its long name. The files are the signed ones from the [releases page](https://github.com/libracoder/kiri-forge/releases). Homebrew lists it as `kfg`; `forge` and `kiri-forge` are other names for the same formula.
+
+To remove it:
+
+```sh
+brew uninstall kfg
+```
+
+Problems with Kiri Forge go to [libracoder/kiri-forge](https://github.com/libracoder/kiri-forge/issues).
+
 Problems with Kiri itself go to [libracoder/kiri](https://github.com/libracoder/kiri/issues). Problems with the cask go here.
