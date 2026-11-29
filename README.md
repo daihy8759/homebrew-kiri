@@ -25,14 +25,14 @@ The cask is on its way to Homebrew's main list too. Once it lands there, `brew i
 brew install libracoder/kiri/forge
 ```
 
-This installs the `kfg` command, and `kiri-forge`, which is the same program under its long name. The files are the signed ones from the [releases page](https://github.com/libracoder/kiri-forge/releases). Homebrew lists it as `kfg`; `forge` and `kiri-forge` are other names for the same formula.
+This installs the `kfg` command, and `kiri-forge`, which is the same program under its long name. The files are the signed ones from the [releases page](https://github.com/libracoder/kiri-forge/releases). Homebrew lists it as `kiri-forge`; `forge` and `kfg` are other names for the same formula.
 
 To remove it:
 
 ```sh
-brew uninstall kfg
+brew uninstall kiri-forge
 ```
 
 Problems with Kiri Forge go to [libracoder/kiri-forge](https://github.com/libracoder/kiri-forge/issues).
 
-Problems with Kiri itself go to [libracoder/kiri](https://github.com/libracoder/kiri/issues). Problems with the cask go here.
+Problems with Kiri itself go to [libracoder/kiri](https://github.com/libracoder/kiri/issues). Problems with the tap go here.
