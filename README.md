@@ -2,20 +2,42 @@
 
 The Homebrew tap for [Kiri](https://runkiri.com), the container runtime that works with the Docker CLI, Compose and buildx.
 
+## Desktop app (cask)
+
 ```sh
 brew install --cask libracoder/kiri/kiri
 ```
 
-This installs `Kiri.app`, the same signed app as the DMG on the [releases page](https://github.com/libracoder/kiri/releases). The app keeps itself up to date.
+This installs `Kiri.app` into `/Applications`, the same signed app as the DMG on the [releases page](https://github.com/libracoder/kiri/releases). Opening Kiri sets up the `kiri` Docker context and keeps itself up to date.
 
-To remove Kiri:
+To remove the desktop app:
 
 ```sh
 brew uninstall --cask kiri         # the app
 brew uninstall --zap --cask kiri   # the app, Kiri's setup, and its images and volumes
 ```
 
-The cask is on its way to Homebrew's main list too. Once it lands there, `brew install --cask kiri` will work without this tap.
+## Headless CLI and engine (formula)
+
+For terminal-only workflows managed with `brew services`:
+
+```sh
+brew install libracoder/kiri/kiri
+brew services start kiri
+kiri setup --use --no-agent
+```
+
+This installs the signed bundle under Homebrew's prefix (`$(brew --prefix)/opt/kiri/libexec/Kiri.app`), links `kiri` onto `PATH`, and manages `kiri daemon` through `brew services`. Updates come through `brew upgrade kiri`.
+
+To remove the formula:
+
+```sh
+kiri setup --uninstall
+brew services stop kiri
+brew uninstall kiri
+```
+
+Note: the cask and the formula both manage the Kiri engine, so install one or the other.
 
 ## Kiri Forge
 
