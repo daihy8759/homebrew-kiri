@@ -25,7 +25,7 @@ class Kiri < Formula
   conflicts_with because: "both install Kiri and manage the Kiri engine", cask: "kiri"
 
   def install
-    libexec.install "Kiri.app"
+    (libexec/"Kiri.app").install "Contents"
     bin.install_symlink libexec/"Kiri.app/Contents/MacOS/kiri"
   end
 
