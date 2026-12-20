@@ -8,17 +8,17 @@ class Kiri < Formula
     strategy :github_latest
   end
 
-  depends_on macos: :sonoma
+  depends_on macos: :monterey
 
   on_macos do
     on_arm do
-      url "https://github.com/libracoder/kiri/releases/download/v0.3.2/Kiri-0.3.2-arm64.tar.gz"
-      sha256 "20482390730397c4a848584606de2eae8eca95fd894bb5edfe913b0f95d39b57"
+      url "https://github.com/libracoder/kiri/releases/download/v0.3.3/Kiri-0.3.3-arm64.tar.gz"
+      sha256 "530e0c8e2eddbf4335255670c40f1fc89de0f98e3d9946b86132f22a022a9500"
     end
 
     on_intel do
-      url "https://github.com/libracoder/kiri/releases/download/v0.3.2/Kiri-0.3.2-x86_64.tar.gz"
-      sha256 "0cfb011c305ee078d980a0e50f9f26587be3ddb639f6025770f13377a4fdccb1"
+      url "https://github.com/libracoder/kiri/releases/download/v0.3.3/Kiri-0.3.3-x86_64.tar.gz"
+      sha256 "074ca7bf243f07fbe901bc4d16969898cca4f2aa8b0796b30f27c887bdbee23a"
     end
   end
 
